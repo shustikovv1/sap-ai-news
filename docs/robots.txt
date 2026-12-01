@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shustikovv1.github.io/sap-ai-news/sitemap.xml

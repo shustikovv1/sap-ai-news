@@ -1,0 +1,592 @@
+[
+  {
+    "id": 2,
+    "channel": "sap_ai_news",
+    "title": "Manager Magazin: ключевые ИИ-продукты SAP снова сдвигаются",
+    "body_html": "<p>По данным издания, запуск Joule Work, Joule Studio и продуктов партнёрства с n8n переносится на I квартал 2027 года, приоритетом названы стабильность и безопасность. Старт кооперации с n8n, которую клиентам обещал CEO Кристиан Кляйн, снова откладывается.</p>\n<p>CFO SAP Доминик Асам на конференции Morgan Stanley, по данным Börse Express, сказал, что Joule Studio предлагается бесплатно до конца 2026 года.</p>\n<p>Стоит сверять с официальным графиком SAP: компания описывала поэтапный rollout Joule Work и Joule Studio как уже идущий, а на Q1 2027 относила отдельные функции, например Enterprise AI Gateway и n8n-workflows в Joule Studio.</p>\n<p>📅 21 и 26 ноября 2026<br>🔗 <a href=\"https://www.boerse-express.com/news/articles/sap-aktie-manager-magazin-sieht-ki-fahrplan-verrutscht-965191\" target=\"_blank\" rel=\"noopener noreferrer\">Börse Express</a> · <a href=\"https://www.manager-magazin.de/unternehmen/tech/sap-unter-druck-zentrale-ki-produkte-verzoegern-sich-laenger-als-gedacht-a-f17bab2a-5113-4a87-822d-e8ed316d104a\" target=\"_blank\" rel=\"noopener noreferrer\">manager magazin</a></p>\n<p>#SAP #Joule #AI</p>",
+    "text": "По данным издания, запуск Joule Work, Joule Studio и продуктов партнёрства с n8n переносится на I квартал 2027 года, приоритетом названы стабильность и безопасность. Старт кооперации с n8n, которую клиентам обещал CEO Кристиан Кляйн, снова откладывается.\n\nCFO SAP Доминик Асам на конференции Morgan Stanley, по данным Börse Express, сказал, что Joule Studio предлагается бесплатно до конца 2026 года.\n\nСтоит сверять с официальным графиком SAP: компания описывала поэтапный rollout Joule Work и Joule Studio как уже идущий, а на Q1 2027 относила отдельные функции, например Enterprise AI Gateway и n8n-workflows в Joule Studio.\n\n📅 21 и 26 ноября 2026\n🔗 Börse Express · manager magazin\n\n#SAP #Joule #AI",
+    "description": "По данным издания, запуск Joule Work, Joule Studio и продуктов партнёрства с n8n переносится на I квартал 2027 года, приоритетом названы стабильность и…",
+    "date": "2026-11-27T13:55:25Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/2",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://www.boerse-express.com/news/articles/sap-aktie-manager-magazin-sieht-ki-fahrplan-verrutscht-965191",
+        "title": "Börse Express"
+      },
+      {
+        "url": "https://www.manager-magazin.de/unternehmen/tech/sap-unter-druck-zentrale-ki-produkte-verzoegern-sich-laenger-als-gedacht-a-f17bab2a-5113-4a87-822d-e8ed316d104a",
+        "title": "manager magazin"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Manager-Magazin-klyuchevye-II-produkty-SAP-snova-sdvigayutsya-12-01"
+  },
+  {
+    "id": 3,
+    "channel": "sap_ai_news",
+    "title": "SAP усиливает связку Joule Work с Microsoft Work IQ и Copilot Studio",
+    "body_html": "<p>SAP объявила, что Joule Work становится совместимым с Microsoft Work IQ, представленным на Ignite: к операционным данным и процессам SAP добавляется рабочий контекст из Microsoft 365. Агенты из Microsoft Copilot Studio через agent gateway и открытый протокол A2A могут передавать SAP-задачи напрямую Joule Agents, не воссоздавая бизнес-логику заново; идентичность, политики и безопасность сохраняются.</p>\n<p>Общую основу данных даёт SAP Business Data Cloud Connect for Microsoft Fabric — двусторонняя интеграция без копирования. В качестве примера SAP называет Nestlé: компания использует RISE with SAP на Azure и Joule Assistants в процессах accounts receivable.</p>\n<p>Также с Ignite: табличные foundation-модели SAP (TabFM) доступны в Microsoft Foundry, а Microsoft 365 Copilot можно подключать к SAP ERP (RISE, S/4HANA, ECC) через MCP-серверы на SAP BTP или Azure API Management.</p>\n<p>📅 17–20 ноября 2026<br>🔗 <a href=\"https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a> · <a href=\"https://techcommunity.microsoft.com/blog/sapapplications/microsoft-and-sap-at-ignite-2026-connecting-sap-customers-to-ai-agents-data-and-/4573931\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Community Hub</a></p>\n<p>#SAP #Joule #Microsoft #AI</p>",
+    "text": "SAP объявила, что Joule Work становится совместимым с Microsoft Work IQ, представленным на Ignite: к операционным данным и процессам SAP добавляется рабочий контекст из Microsoft 365. Агенты из Microsoft Copilot Studio через agent gateway и открытый протокол A2A могут передавать SAP-задачи напрямую Joule Agents, не воссоздавая бизнес-логику заново; идентичность, политики и безопасность сохраняются.\n\nОбщую основу данных даёт SAP Business Data Cloud Connect for Microsoft Fabric — двусторонняя интеграция без копирования. В качестве примера SAP называет Nestlé: компания использует RISE with SAP на Azure и Joule Assistants в процессах accounts receivable.\n\nТакже с Ignite: табличные foundation-модели SAP (TabFM) доступны в Microsoft Foundry, а Microsoft 365 Copilot можно подключать к SAP ERP (RISE, S/4HANA, ECC) через MCP-серверы на SAP BTP или Azure API Management.\n\n📅 17–20 ноября 2026\n🔗 SAP News Center · Microsoft Community Hub\n\n#SAP #Joule #Microsoft #AI",
+    "description": "SAP объявила, что Joule Work становится совместимым с Microsoft Work IQ, представленным на Ignite: к операционным данным и процессам SAP добавляется рабочий…",
+    "date": "2026-11-27T14:24:28Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/3",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "Microsoft",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/",
+        "title": "SAP News Center"
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/sapapplications/microsoft-and-sap-at-ignite-2026-connecting-sap-customers-to-ai-agents-data-and-/4573931",
+        "title": "Microsoft Community Hub"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-usilivaet-svyazku-Joule-Work-s-Microsoft-Work-IQ-i-Copilot-Studio-12-01"
+  },
+  {
+    "id": 4,
+    "channel": "sap_ai_news",
+    "title": "AWS и SAP запустили agent-to-agent совместимость",
+    "body_html": "<p>Агент на Amazon Bedrock AgentCore теперь может обнаружить Joule-агента, отправить ему задачу через SAP agent gateway по открытому протоколу A2A (под эгидой Linux Foundation) и получить результат без точечных интеграций.</p>\n<p>Доверие между платформами обеспечивает SAP Cloud Identity Services: каждый вызов идёт от имени вошедшего пользователя и подчиняется его SAP-авторизациям. Пока работает направление AWS → SAP, вызовы от Joule к агентам AWS обещают добавить позже. Для бизнес-пользователей точкой входа может стать ассистент AWS Quick.</p>\n<p>📅 20 ноября 2026<br>🔗 <a href=\"https://aws.amazon.com/blogs/awsforsap/announcing-agent-to-agent-interoperability-between-aws-ai-services-and-sap-agents/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS for SAP</a></p>\n<p>#SAP #AWS #Joule #AIагенты</p>",
+    "text": "Агент на Amazon Bedrock AgentCore теперь может обнаружить Joule-агента, отправить ему задачу через SAP agent gateway по открытому протоколу A2A (под эгидой Linux Foundation) и получить результат без точечных интеграций.\n\nДоверие между платформами обеспечивает SAP Cloud Identity Services: каждый вызов идёт от имени вошедшего пользователя и подчиняется его SAP-авторизациям. Пока работает направление AWS → SAP, вызовы от Joule к агентам AWS обещают добавить позже. Для бизнес-пользователей точкой входа может стать ассистент AWS Quick.\n\n📅 20 ноября 2026\n🔗 AWS for SAP\n\n#SAP #AWS #Joule #AIагенты",
+    "description": "Агент на Amazon Bedrock AgentCore теперь может обнаружить Joule-агента, отправить ему задачу через SAP agent gateway по открытому протоколу A2A (под эгидой…",
+    "date": "2026-11-27T14:24:32Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/4",
+    "hashtags": [
+      "SAP",
+      "AWS",
+      "Joule",
+      "AIагенты"
+    ],
+    "sources": [
+      {
+        "url": "https://aws.amazon.com/blogs/awsforsap/announcing-agent-to-agent-interoperability-between-aws-ai-services-and-sap-agents/",
+        "title": "AWS for SAP"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/AWS-i-SAP-zapustili-agent-to-agent-sovmestimost-12-01"
+  },
+  {
+    "id": 5,
+    "channel": "sap_ai_news",
+    "title": "DSAG: доступ к SAP AI для on-prem может обойти средний бизнес",
+    "body_html": "<p>Новый председатель немецкоязычной группы пользователей DSAG Томас Хенцлер назвал Joule Studio 2.0 «скачком вперёд», но коммерческие условия доступа остаются предметом переговоров. Доступ требует существенного обязательства по RISE with SAP: компании с одной системой ECC, по его словам, пришлось бы перевести всю on-prem поддержку в облачную подписку.</p>\n<p>SAP ответила, что обязательство по cloud ERP отделено от сроков миграции, а право доступа «не определяется числом ERP-инстансов». The Register напоминает оценку Gartner: лишь 39% из 35 000 клиентов ECC купили или оформили подписку на S/4HANA.</p>\n<p>📅 18 ноября 2026<br>🔗 <a href=\"https://www.theregister.com/applications/2026/11/18/sap-opens-ai-to-on-prem-customers-but-cloud-commitments-could-shut-smaller-firms-out/5310056\" target=\"_blank\" rel=\"noopener noreferrer\">The Register</a></p>\n<p>#SAP #DSAG #RISE #AI</p>",
+    "text": "Новый председатель немецкоязычной группы пользователей DSAG Томас Хенцлер назвал Joule Studio 2.0 «скачком вперёд», но коммерческие условия доступа остаются предметом переговоров. Доступ требует существенного обязательства по RISE with SAP: компании с одной системой ECC, по его словам, пришлось бы перевести всю on-prem поддержку в облачную подписку.\n\nSAP ответила, что обязательство по cloud ERP отделено от сроков миграции, а право доступа «не определяется числом ERP-инстансов». The Register напоминает оценку Gartner: лишь 39% из 35 000 клиентов ECC купили или оформили подписку на S/4HANA.\n\n📅 18 ноября 2026\n🔗 The Register\n\n#SAP #DSAG #RISE #AI",
+    "description": "Новый председатель немецкоязычной группы пользователей DSAG Томас Хенцлер назвал Joule Studio 2.0 «скачком вперёд», но коммерческие условия доступа остаются…",
+    "date": "2026-11-27T14:24:35Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/5",
+    "hashtags": [
+      "SAP",
+      "DSAG",
+      "RISE",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://www.theregister.com/applications/2026/11/18/sap-opens-ai-to-on-prem-customers-but-cloud-commitments-could-shut-smaller-firms-out/5310056",
+        "title": "The Register"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/DSAG-dostup-k-SAP-AI-dlya-on-prem-mozhet-obojti-srednij-biznes-12-01"
+  },
+  {
+    "id": 6,
+    "channel": "sap_ai_news",
+    "title": "CAIO SAP: в Joule Work можно ограничить дневной расход ИИ",
+    "body_html": "<p>Главный ИИ-директор SAP Джонатан фон Рюден рассказал, как сдерживать стоимость агентов. В Joule Work можно задать дневной лимит на сотрудника и разные бюджеты по отделам или странам; при исчерпании лимита можно запросить дополнительный объём.</p>\n<p>Большинство пользователей не меняют модель по умолчанию, поэтому удачный выбор default-модели уже заметно снижает затраты. Расход видно в токенах, AI Units или Agent Actions, но напрямую связать его с созданной ценностью SAP ещё предстоит. SAP Agent Gateway заявлен бесплатным, для контроля runtime анонсирован SAP Enterprise AI Gateway.</p>\n<p>📅 11 и 20 ноября 2026<br>🔗 <a href=\"https://www.cio.com/article/4249833/sap-caio-we-need-to-be-more-precise-in-managing-the-use-of-ai.html\" target=\"_blank\" rel=\"noopener noreferrer\">CIO</a> · <a href=\"https://www.computerwoche.de/article/4245628/wir-mussen-praziser-werden-den-ki-einsatz-zu-steuern.html\" target=\"_blank\" rel=\"noopener noreferrer\">Computerwoche</a></p>\n<p>#SAP #Joule #AI #FinOps</p>",
+    "text": "Главный ИИ-директор SAP Джонатан фон Рюден рассказал, как сдерживать стоимость агентов. В Joule Work можно задать дневной лимит на сотрудника и разные бюджеты по отделам или странам; при исчерпании лимита можно запросить дополнительный объём.\n\nБольшинство пользователей не меняют модель по умолчанию, поэтому удачный выбор default-модели уже заметно снижает затраты. Расход видно в токенах, AI Units или Agent Actions, но напрямую связать его с созданной ценностью SAP ещё предстоит. SAP Agent Gateway заявлен бесплатным, для контроля runtime анонсирован SAP Enterprise AI Gateway.\n\n📅 11 и 20 ноября 2026\n🔗 CIO · Computerwoche\n\n#SAP #Joule #AI #FinOps",
+    "description": "Главный ИИ-директор SAP Джонатан фон Рюден рассказал, как сдерживать стоимость агентов. В Joule Work можно задать дневной лимит на сотрудника и разные бюджеты…",
+    "date": "2026-11-27T14:24:39Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/6",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "AI",
+      "FinOps"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cio.com/article/4249833/sap-caio-we-need-to-be-more-precise-in-managing-the-use-of-ai.html",
+        "title": "CIO"
+      },
+      {
+        "url": "https://www.computerwoche.de/article/4245628/wir-mussen-praziser-werden-den-ki-einsatz-zu-steuern.html",
+        "title": "Computerwoche"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/CAIO-SAP-v-Joule-Work-mozhno-ogranichit-dnevnoj-rashod-II-12-01"
+  },
+  {
+    "id": 7,
+    "channel": "sap_ai_news",
+    "title": "PwC: ИИ помогает обосновать апгрейд ERP, но это не единственный путь",
+    "body_html": "<p>PwC советует включать эффект от ИИ в бизнес-кейс миграции: «чистый» digital core упрощает внедрение агентов и ускоряет отдачу. Бюджеты на ERP и на ИИ теперь часто конкурируют, хотя между ними есть синергия.</p>\n<p>Но есть и другой путь: британский ритейлер Kingfisher (B&amp;Q) отказался от перехода с ECC, ушёл на стороннюю поддержку Rimini Street и строит ИИ-стратегию вокруг текущей ERP на технологиях Databricks и Google. Mainstream-поддержка ECC 6.0 заканчивается в декабре 2027 года, расширенная — в 2030-м.</p>\n<p>📅 20 ноября 2026<br>🔗 <a href=\"https://www.theregister.com/ai-and-ml/2026/11/20/ai-could-open-wallets-where-erp-upgrade-pitches-cant-says-pwc/5311221\" target=\"_blank\" rel=\"noopener noreferrer\">The Register</a></p>\n<p>#SAP #ECC #S4HANA #AI</p>",
+    "text": "PwC советует включать эффект от ИИ в бизнес-кейс миграции: «чистый» digital core упрощает внедрение агентов и ускоряет отдачу. Бюджеты на ERP и на ИИ теперь часто конкурируют, хотя между ними есть синергия.\n\nНо есть и другой путь: британский ритейлер Kingfisher (B&Q) отказался от перехода с ECC, ушёл на стороннюю поддержку Rimini Street и строит ИИ-стратегию вокруг текущей ERP на технологиях Databricks и Google. Mainstream-поддержка ECC 6.0 заканчивается в декабре 2027 года, расширенная — в 2030-м.\n\n📅 20 ноября 2026\n🔗 The Register\n\n#SAP #ECC #S4HANA #AI",
+    "description": "PwC советует включать эффект от ИИ в бизнес-кейс миграции: «чистый» digital core упрощает внедрение агентов и ускоряет отдачу. Бюджеты на ERP и на ИИ теперь…",
+    "date": "2026-11-27T14:24:42Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/7",
+    "hashtags": [
+      "SAP",
+      "ECC",
+      "S4HANA",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://www.theregister.com/ai-and-ml/2026/11/20/ai-could-open-wallets-where-erp-upgrade-pitches-cant-says-pwc/5311221",
+        "title": "The Register"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/PwC-II-pomogaet-obosnovat-apgrejd-ERP-no-ehto-ne-edinstvennyj-put-12-01"
+  },
+  {
+    "id": 8,
+    "channel": "sap_ai_news",
+    "title": "Whitepaper SAP: без бизнес-контекста агентам нельзя доверять автономию",
+    "body_html": "<p>SAP News разобрал whitepaper «Trusted Before Autonomous» от Reltio (компания SAP), основанный на программе для 22 топ-менеджеров. В демонстрации агент с корпоративными определениями нашёл 13 нужных renewal-счетов против 23 без контекста и потратил примерно на 25% меньше токенов.</p>\n<p>69% участников назвали условием для действий агента назначенного ответственного за ошибки, столько же — жёсткие границы. Пример из фармы: из ~38 000 рекомендаций в месяц 86% оценивались как хорошие, но исполнялось лишь 5%. Авторы предлагают 100-дневный план запуска первого агентного кейса.</p>\n<p>📅 27 ноября 2026<br>🔗 <a href=\"https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a></p>\n<p>#SAP #AIагенты #AI</p>",
+    "text": "SAP News разобрал whitepaper «Trusted Before Autonomous» от Reltio (компания SAP), основанный на программе для 22 топ-менеджеров. В демонстрации агент с корпоративными определениями нашёл 13 нужных renewal-счетов против 23 без контекста и потратил примерно на 25% меньше токенов.\n\n69% участников назвали условием для действий агента назначенного ответственного за ошибки, столько же — жёсткие границы. Пример из фармы: из ~38 000 рекомендаций в месяц 86% оценивались как хорошие, но исполнялось лишь 5%. Авторы предлагают 100-дневный план запуска первого агентного кейса.\n\n📅 27 ноября 2026\n🔗 SAP News Center\n\n#SAP #AIагенты #AI",
+    "description": "SAP News разобрал whitepaper «Trusted Before Autonomous» от Reltio (компания SAP), основанный на программе для 22 топ-менеджеров. В демонстрации агент с…",
+    "date": "2026-11-27T14:24:46Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/8",
+    "hashtags": [
+      "SAP",
+      "AIагенты",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/2026/11/build-first-agentic-use-case-new-whitepaper-road-map-enterprise-ai/",
+        "title": "SAP News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Whitepaper-SAP-bez-biznes-konteksta-agentam-nelzya-doveryat-avtonomiyu-12-01"
+  },
+  {
+    "id": 9,
+    "channel": "sap_ai_news",
+    "title": "SAP и planqc показали квантовый компьютер в ландшафте SAP",
+    "body_html": "<p>На Quantum Day Munich SAP и мюнхенский производитель квантовых компьютеров planqc впервые показали, как нейтрально-атомный квантовый компьютер встраивается в ландшафт SAP. Компании демонстрируют «квантовых агентов» и сценарий оптимизации загрузки оборудования (пока на симуляторе). Испытания на реальном железе planqc намечены на 2027 год.</p>\n<p>📅 26 ноября 2026<br>🔗 <a href=\"https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a></p>\n<p>#SAP #Quantum #AI</p>",
+    "text": "На Quantum Day Munich SAP и мюнхенский производитель квантовых компьютеров planqc впервые показали, как нейтрально-атомный квантовый компьютер встраивается в ландшафт SAP. Компании демонстрируют «квантовых агентов» и сценарий оптимизации загрузки оборудования (пока на симуляторе). Испытания на реальном железе planqc намечены на 2027 год.\n\n📅 26 ноября 2026\n🔗 SAP News Center\n\n#SAP #Quantum #AI",
+    "description": "На Quantum Day Munich SAP и мюнхенский производитель квантовых компьютеров planqc впервые показали, как нейтрально-атомный квантовый компьютер встраивается в…",
+    "date": "2026-11-27T14:24:49Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/9",
+    "hashtags": [
+      "SAP",
+      "Quantum",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/",
+        "title": "SAP News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-i-planqc-pokazali-kvantovyj-kompyuter-v-landshafte-SAP-12-01"
+  },
+  {
+    "id": 10,
+    "channel": "sap_ai_news",
+    "title": "Bloomberg: SAP рассматривает сокращение не менее 10 000 сотрудников в рамках ИИ-реструктуризации",
+    "body_html": "<p>По данным Bloomberg со ссылкой на осведомлённые источники, SAP готовит реструктуризацию, связанную с ИИ, которая может затронуть минимум 10 000 рабочих мест — около 9% глобального штата (более 110 000 человек). Итоговое число может измениться после переговоров с представителями работников; Handelsblatt со ссылкой на инсайдера пишет даже о 15 000. Reuters не смог независимо подтвердить информацию.</p>\n<p>План пока не финализирован: решение и объявление ожидаются в начале 2027 года, по данным WirtschaftsWoche — около публикации годовых результатов в конце января. SAP от комментариев по цифрам отказалась, заявив, что «ИИ стремительно меняет бизнес-среду» и компания постоянно пересматривает, как должны развиваться организация и персонал. В Германии речь, вероятно, пойдёт в основном о добровольных уходах. Предыдущая крупная реструктуризация была в 2024 году (около 8 000 позиций).</p>\n<p>📅 26–27 ноября 2026<br>🔗 <a href=\"https://www.reuters.com/5f374b32b07b/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters</a> · <a href=\"https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html\" target=\"_blank\" rel=\"noopener noreferrer\">tagesschau.de</a></p>\n<p>#SAP #AI #Реструктуризация #Bloomberg</p>",
+    "text": "По данным Bloomberg со ссылкой на осведомлённые источники, SAP готовит реструктуризацию, связанную с ИИ, которая может затронуть минимум 10 000 рабочих мест — около 9% глобального штата (более 110 000 человек). Итоговое число может измениться после переговоров с представителями работников; Handelsblatt со ссылкой на инсайдера пишет даже о 15 000. Reuters не смог независимо подтвердить информацию.\n\nПлан пока не финализирован: решение и объявление ожидаются в начале 2027 года, по данным WirtschaftsWoche — около публикации годовых результатов в конце января. SAP от комментариев по цифрам отказалась, заявив, что «ИИ стремительно меняет бизнес-среду» и компания постоянно пересматривает, как должны развиваться организация и персонал. В Германии речь, вероятно, пойдёт в основном о добровольных уходах. Предыдущая крупная реструктуризация была в 2024 году (около 8 000 позиций).\n\n📅 26–27 ноября 2026\n🔗 Reuters · tagesschau.de\n\n#SAP #AI #Реструктуризация #Bloomberg",
+    "description": "По данным Bloomberg со ссылкой на осведомлённые источники, SAP готовит реструктуризацию, связанную с ИИ, которая может затронуть минимум 10 000 рабочих мест…",
+    "date": "2026-11-27T15:48:43Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/10",
+    "hashtags": [
+      "SAP",
+      "AI",
+      "Реструктуризация",
+      "Bloomberg"
+    ],
+    "sources": [
+      {
+        "url": "https://www.reuters.com/5f374b32b07b/technology/sap-considers-least-10000-job-cuts-ai-restructuring-bloomberg-reports-2026-11-26/",
+        "title": "Reuters"
+      },
+      {
+        "url": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html",
+        "title": "tagesschau.de"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Bloomberg-SAP-rassmatrivaet-sokrashchenie-ne-menee-10-000-sotrudnikov-v-ramkah-II-restrukturizacii-12-01"
+  },
+  {
+    "id": 11,
+    "channel": "sap_ai_news",
+    "title": "SAP AI Core запущен в Китае, первый партнёр по LLM — Qwen от Alibaba",
+    "body_html": "<p>SAP China и Alibaba Group объявили о новом этапе стратегического сотрудничества: SAP AI Core официально запущен в Китае, а большая языковая модель Qwen (千问) стала первым партнёром по моделям для SAP AI Core на китайском рынке.</p>\n<p>Китайские компании смогут в локализованной и соответствующей требованиям среде строить ИИ-сценарии для финансов, цепочек поставок, закупок, HR и клиентского опыта. SAP AI Core — часть SAP Business AI Platform, отвечающая за запуск, оркестрацию и управление моделями; поддержка Qwen должна лучше учитывать китайский язык и местную бизнес-специфику. Стороны планируют расширять локальную экосистему на пути к «Autonomous Enterprise».</p>\n<p>📅 26 ноября 2026<br>🔗 <a href=\"https://news.sap.cn/2026/11/sap-strengthens-strategic-cooperation-with-alibaba/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP China News Center</a></p>\n<p>#SAP #AICore #Alibaba #Qwen</p>",
+    "text": "SAP China и Alibaba Group объявили о новом этапе стратегического сотрудничества: SAP AI Core официально запущен в Китае, а большая языковая модель Qwen (千问) стала первым партнёром по моделям для SAP AI Core на китайском рынке.\n\nКитайские компании смогут в локализованной и соответствующей требованиям среде строить ИИ-сценарии для финансов, цепочек поставок, закупок, HR и клиентского опыта. SAP AI Core — часть SAP Business AI Platform, отвечающая за запуск, оркестрацию и управление моделями; поддержка Qwen должна лучше учитывать китайский язык и местную бизнес-специфику. Стороны планируют расширять локальную экосистему на пути к «Autonomous Enterprise».\n\n📅 26 ноября 2026\n🔗 SAP China News Center\n\n#SAP #AICore #Alibaba #Qwen",
+    "description": "SAP China и Alibaba Group объявили о новом этапе стратегического сотрудничества: SAP AI Core официально запущен в Китае, а большая языковая модель Qwen (千问)…",
+    "date": "2026-11-27T15:48:49Z",
+    "date_ru": "27 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/11",
+    "hashtags": [
+      "SAP",
+      "AICore",
+      "Alibaba",
+      "Qwen"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.cn/2026/11/sap-strengthens-strategic-cooperation-with-alibaba/",
+        "title": "SAP China News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-AI-Core-zapushchen-v-Kitae-pervyj-partnyor-po-LLM--Qwen-ot-Alibaba-12-01"
+  },
+  {
+    "id": 12,
+    "channel": "sap_ai_news",
+    "title": "CTO SAP в Bloomberg: ИИ не убивает корпоративный софт, а делает его ценнее",
+    "body_html": "<p>Технический директор SAP Филипп Херциг в подкасте Bloomberg Intelligence «Tech Disruptors» обсудил с аналитиком Анурагом Раной, разрушает ли ИИ рынок enterprise-ПО или повышает его ценность. «Люди сейчас заново открывают детерминированные workflow и празднуют это как что-то новое», — говорит Херциг.</p>\n<p>В выпуске речь идёт о том, как Joule Work и Spaces меняют пользовательский интерфейс и как SAP управляет всё более автономными агентами через AI Agent Hub. По словам Херцига, граф знаний SAP, охватывающий 7 млн полей в 500 тыс. таблиц, помогает агентам быстрее приходить к результату и тратить намного меньше токенов.</p>\n<p>Главным слоем он считает данные: их, по его словам, усиливают сделки по Reltio и Dremio, а также табличные foundation-модели вроде TabPFN. Выпуск длится 47 минут.</p>\n<p>📅 27 ноября 2026<br>🔗 <a href=\"https://www.bloomberg.com/news/audio/2026-11-27/tech-disruptors-sap-cto-on-how-ai-disrupts-enterprise-software\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg</a> · <a href=\"https://podimo.com/en/shows/tech-disruptors/episode/d1d10f01-bfe2-5147-bb03-b20baf537aee\" target=\"_blank\" rel=\"noopener noreferrer\">Podimo</a></p>\n<p>#SAP #Joule #AIагенты #Bloomberg</p>",
+    "text": "Технический директор SAP Филипп Херциг в подкасте Bloomberg Intelligence «Tech Disruptors» обсудил с аналитиком Анурагом Раной, разрушает ли ИИ рынок enterprise-ПО или повышает его ценность. «Люди сейчас заново открывают детерминированные workflow и празднуют это как что-то новое», — говорит Херциг.\n\nВ выпуске речь идёт о том, как Joule Work и Spaces меняют пользовательский интерфейс и как SAP управляет всё более автономными агентами через AI Agent Hub. По словам Херцига, граф знаний SAP, охватывающий 7 млн полей в 500 тыс. таблиц, помогает агентам быстрее приходить к результату и тратить намного меньше токенов.\n\nГлавным слоем он считает данные: их, по его словам, усиливают сделки по Reltio и Dremio, а также табличные foundation-модели вроде TabPFN. Выпуск длится 47 минут.\n\n📅 27 ноября 2026\n🔗 Bloomberg · Podimo\n\n#SAP #Joule #AIагенты #Bloomberg",
+    "description": "Технический директор SAP Филипп Херциг в подкасте Bloomberg Intelligence «Tech Disruptors» обсудил с аналитиком Анурагом Раной, разрушает ли ИИ рынок…",
+    "date": "2026-11-28T05:51:37Z",
+    "date_ru": "28 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/12",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "AIагенты",
+      "Bloomberg"
+    ],
+    "sources": [
+      {
+        "url": "https://www.bloomberg.com/news/audio/2026-11-27/tech-disruptors-sap-cto-on-how-ai-disrupts-enterprise-software",
+        "title": "Bloomberg"
+      },
+      {
+        "url": "https://podimo.com/en/shows/tech-disruptors/episode/d1d10f01-bfe2-5147-bb03-b20baf537aee",
+        "title": "Podimo"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/CTO-SAP-v-Bloomberg-II-ne-ubivaet-korporativnyj-soft-a-delaet-ego-cennee-12-01"
+  },
+  {
+    "id": 13,
+    "channel": "sap_ai_news",
+    "title": "SAP подтвердила киберинцидент в своей среде разработки на GitHub",
+    "body_html": "<p>SAP подтвердила инцидент безопасности после публикации Der Spiegel: по данным журнала, атакующие проникли в среду разработки компании на GitHub, получили токены аутентификации сотрудников и смогли копировать и изменять исходный код. Источники Spiegel допускают, что взломщикам помогали ИИ-инструменты. Внутри SAP инцидент получил кодовое название «Project Granite».</p>\n<p>В SAP заявили, что приняли необходимые меры и на данный момент не нашли признаков несанкционированного доступа к бизнес-данным клиентов. По сообщениям Handelsblatt и The Record, компания ограничила доступ к GitHub, остановила автоматизированные процессы разработки и заменила ключи подписи ПО. Пока неясно, был ли похищен проприетарный код и попал ли изменённый код в поставки клиентам.</p>\n<p>На фоне инцидента BSI выпустило предупреждение об агентных ИИ-инструментах для кибератак (ARTEX, CAIRN, PentAGI). В апреле SAP уже сталкивалась с отдельной атакой на цепочку поставок через свои open-source-пакеты.</p>\n<p>📅 27 ноября 2026<br>🔗 <a href=\"https://therecord.media/sap-germany-cyberattack-github\" target=\"_blank\" rel=\"noopener noreferrer\">The Record</a> · <a href=\"https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/\" target=\"_blank\" rel=\"noopener noreferrer\">BleepingComputer</a></p>\n<p>#SAP #Кибербезопасность #AI #GitHub</p>",
+    "text": "SAP подтвердила инцидент безопасности после публикации Der Spiegel: по данным журнала, атакующие проникли в среду разработки компании на GitHub, получили токены аутентификации сотрудников и смогли копировать и изменять исходный код. Источники Spiegel допускают, что взломщикам помогали ИИ-инструменты. Внутри SAP инцидент получил кодовое название «Project Granite».\n\nВ SAP заявили, что приняли необходимые меры и на данный момент не нашли признаков несанкционированного доступа к бизнес-данным клиентов. По сообщениям Handelsblatt и The Record, компания ограничила доступ к GitHub, остановила автоматизированные процессы разработки и заменила ключи подписи ПО. Пока неясно, был ли похищен проприетарный код и попал ли изменённый код в поставки клиентам.\n\nНа фоне инцидента BSI выпустило предупреждение об агентных ИИ-инструментах для кибератак (ARTEX, CAIRN, PentAGI). В апреле SAP уже сталкивалась с отдельной атакой на цепочку поставок через свои open-source-пакеты.\n\n📅 27 ноября 2026\n🔗 The Record · BleepingComputer\n\n#SAP #Кибербезопасность #AI #GitHub",
+    "description": "SAP подтвердила инцидент безопасности после публикации Der Spiegel: по данным журнала, атакующие проникли в среду разработки компании на GitHub, получили токены…",
+    "date": "2026-11-28T10:53:34Z",
+    "date_ru": "28 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/13",
+    "hashtags": [
+      "SAP",
+      "Кибербезопасность",
+      "AI",
+      "GitHub"
+    ],
+    "sources": [
+      {
+        "url": "https://therecord.media/sap-germany-cyberattack-github",
+        "title": "The Record"
+      },
+      {
+        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+        "title": "BleepingComputer"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-podtverdila-kiberincident-v-svoej-srede-razrabotki-na-GitHub-12-01"
+  },
+  {
+    "id": 17,
+    "channel": "sap_ai_news",
+    "title": "SAP Databricks получит полный набор функций Databricks, Genie свяжут с Joule",
+    "body_html": "<p>На Data + AI World Tour в Мюнхене Databricks рассказала подробности расширения, анонсированного на SAP TechEd: версия Databricks внутри SAP Business Data Cloud со временем получит все возможности самостоятельной платформы. В BDC приходят Genie, Lakeflow, Unity Gateway и Lakebase, а в анонсе SAP также упоминается Agent Bricks — платформа для создания и эксплуатации ИИ-агентов. Сроки общей доступности не названы.</p>\n<p>Genie отвечает на вопросы о бизнес-данных на естественном языке и доступен как MCP-сервер; планируется двусторонняя связка с Joule. При использовании BDC коммерческой стороной договора остаётся SAP, в том числе для Genie. Unity Gateway управляет моделями, агентами и MCP-серверами и отслеживает их стоимость: по словам Databricks, клиенты каждую неделю спрашивают, какую ценность дают их расходы на токены.</p>\n<p>Новый SAP Application Data Foundation будет передавать в BDC данные из облачных и on-prem систем SAP без собственных пайплайнов извлечения. Помимо Databricks, к BDC подключены Snowflake и Google BigQuery, коннектор к Microsoft Fabric ожидается до конца I квартала 2027 года.</p>\n<p>📅 27 ноября 2026<br>🔗 <a href=\"https://www.heise.de/en/news/SAP-remains-contracting-party-as-Databricks-features-move-to-Business-Data-Cloud-11540591.html\" target=\"_blank\" rel=\"noopener noreferrer\">heise online</a></p>\n<p>#SAP #Databricks #Joule #BDC</p>",
+    "text": "На Data + AI World Tour в Мюнхене Databricks рассказала подробности расширения, анонсированного на SAP TechEd: версия Databricks внутри SAP Business Data Cloud со временем получит все возможности самостоятельной платформы. В BDC приходят Genie, Lakeflow, Unity Gateway и Lakebase, а в анонсе SAP также упоминается Agent Bricks — платформа для создания и эксплуатации ИИ-агентов. Сроки общей доступности не названы.\n\nGenie отвечает на вопросы о бизнес-данных на естественном языке и доступен как MCP-сервер; планируется двусторонняя связка с Joule. При использовании BDC коммерческой стороной договора остаётся SAP, в том числе для Genie. Unity Gateway управляет моделями, агентами и MCP-серверами и отслеживает их стоимость: по словам Databricks, клиенты каждую неделю спрашивают, какую ценность дают их расходы на токены.\n\nНовый SAP Application Data Foundation будет передавать в BDC данные из облачных и on-prem систем SAP без собственных пайплайнов извлечения. Помимо Databricks, к BDC подключены Snowflake и Google BigQuery, коннектор к Microsoft Fabric ожидается до конца I квартала 2027 года.\n\n📅 27 ноября 2026\n🔗 heise online\n\n#SAP #Databricks #Joule #BDC",
+    "description": "На Data + AI World Tour в Мюнхене Databricks рассказала подробности расширения, анонсированного на SAP TechEd: версия Databricks внутри SAP Business Data Cloud…",
+    "date": "2026-11-29T10:53:12Z",
+    "date_ru": "29 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/17",
+    "hashtags": [
+      "SAP",
+      "Databricks",
+      "Joule",
+      "BDC"
+    ],
+    "sources": [
+      {
+        "url": "https://www.heise.de/en/news/SAP-remains-contracting-party-as-Databricks-features-move-to-Business-Data-Cloud-11540591.html",
+        "title": "heise online"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-Databricks-poluchit-polnyj-nabor-funkcij-Databricks-Genie-svyazhut-s-Joule-12-01"
+  },
+  {
+    "id": 18,
+    "channel": "sap_ai_news",
+    "title": "Сокращения в SAP из-за ИИ: в отдельных отделах — до 20%",
+    "body_html": "<p>Новые подробности о возможной реструктуре SAP под ИИ. Источник WirtschaftsWoche утверждает, что планы уже проработаны: «списки уже ходят», а квоты различаются по подразделениям — некоторым предстоит сократить до 20% сотрудников. В Германии действует гарантия занятости до конца 2028 года, поэтому сокращения там пойдут через добровольные программы и досрочный выход на пенсию — от их охвата, по словам инсайдера, зависит масштаб увольнений в США.</p>\n<p>Süddeutsche Zeitung пишет со ссылкой на Handelsblatt и Bloomberg о 10 000, а возможно и 15 000 позиций (около 10% из более чем 110 000 сотрудников), основной фокус — разработка и продажи. Решение по программе ожидается не раньше начала 2027 года. Одновременно SAP активно нанимает: Кристиан Кляйн ещё в августе говорил о потребности в 400–500 data scientists, так что общая численность может остаться стабильной. Официально SAP заявляет, что ничего не решено.</p>\n<p>📅 27 ноября 2026<br>🔗 <a href=\"https://www.wiwo.de/unternehmen/it/sap-stellenabbau-wegen-ki-was-insider-ueber-listen-und-zeitplan-sagen/100273200.html\" target=\"_blank\" rel=\"noopener noreferrer\">WirtschaftsWoche</a> · <a href=\"https://www.sueddeutsche.de/wirtschaft/sap-stellenabbau-ki-software-cyberangriff-li.3587054\" target=\"_blank\" rel=\"noopener noreferrer\">Süddeutsche Zeitung</a></p>\n<p>#SAP #AI #Сокращения #Реструктуризация</p>",
+    "text": "Новые подробности о возможной реструктуре SAP под ИИ. Источник WirtschaftsWoche утверждает, что планы уже проработаны: «списки уже ходят», а квоты различаются по подразделениям — некоторым предстоит сократить до 20% сотрудников. В Германии действует гарантия занятости до конца 2028 года, поэтому сокращения там пойдут через добровольные программы и досрочный выход на пенсию — от их охвата, по словам инсайдера, зависит масштаб увольнений в США.\n\nSüddeutsche Zeitung пишет со ссылкой на Handelsblatt и Bloomberg о 10 000, а возможно и 15 000 позиций (около 10% из более чем 110 000 сотрудников), основной фокус — разработка и продажи. Решение по программе ожидается не раньше начала 2027 года. Одновременно SAP активно нанимает: Кристиан Кляйн ещё в августе говорил о потребности в 400–500 data scientists, так что общая численность может остаться стабильной. Официально SAP заявляет, что ничего не решено.\n\n📅 27 ноября 2026\n🔗 WirtschaftsWoche · Süddeutsche Zeitung\n\n#SAP #AI #Сокращения #Реструктуризация",
+    "description": "Новые подробности о возможной реструктуре SAP под ИИ. Источник WirtschaftsWoche утверждает, что планы уже проработаны: «списки уже ходят», а квоты различаются…",
+    "date": "2026-11-29T15:54:43Z",
+    "date_ru": "29 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/18",
+    "hashtags": [
+      "SAP",
+      "AI",
+      "Сокращения",
+      "Реструктуризация"
+    ],
+    "sources": [
+      {
+        "url": "https://www.wiwo.de/unternehmen/it/sap-stellenabbau-wegen-ki-was-insider-ueber-listen-und-zeitplan-sagen/100273200.html",
+        "title": "WirtschaftsWoche"
+      },
+      {
+        "url": "https://www.sueddeutsche.de/wirtschaft/sap-stellenabbau-ki-software-cyberangriff-li.3587054",
+        "title": "Süddeutsche Zeitung"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Sokrashcheniya-v-SAP-iz-za-II-v-otdelnyh-otdelah--do-20-12-01"
+  },
+  {
+    "id": 19,
+    "channel": "sap_ai_news",
+    "title": "SAP: ИИ меняет первую работу — занятость молодёжи надо ставить в бизнес-повестку",
+    "body_html": "<p>SAP News приводит данные исследования Стэнфорда по зарплатным ведомостям США: среди 22–25-летних занятость на позициях, наиболее подверженных ИИ, отстала на 19% от менее подверженных профессий. У опытных сотрудников такого разрыва нет — изменения происходят там, где начинается карьера.</p>\n<p>SAP предупреждает: компании, отдающие задачи начального уровня ИИ, экономят время сейчас, но через несколько лет им будет сложнее растить собственные кадры. Кристиан Кляйн, возглавляющий совет UNICEF Generation Unlimited, призывает сопровождать крупные инвестиции в ИИ планом для людей. SAP, Accenture и Standard Chartered Foundation стали учредителями Youth Livelihoods Alliance — маршрута от первых навыков к сертификатам и работе.</p>\n<p>📅 25 ноября 2026<br>🔗 <a href=\"https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a></p>\n<p>#SAP #AI #РынокТруда #Карьера</p>",
+    "text": "SAP News приводит данные исследования Стэнфорда по зарплатным ведомостям США: среди 22–25-летних занятость на позициях, наиболее подверженных ИИ, отстала на 19% от менее подверженных профессий. У опытных сотрудников такого разрыва нет — изменения происходят там, где начинается карьера.\n\nSAP предупреждает: компании, отдающие задачи начального уровня ИИ, экономят время сейчас, но через несколько лет им будет сложнее растить собственные кадры. Кристиан Кляйн, возглавляющий совет UNICEF Generation Unlimited, призывает сопровождать крупные инвестиции в ИИ планом для людей. SAP, Accenture и Standard Chartered Foundation стали учредителями Youth Livelihoods Alliance — маршрута от первых навыков к сертификатам и работе.\n\n📅 25 ноября 2026\n🔗 SAP News Center\n\n#SAP #AI #РынокТруда #Карьера",
+    "description": "SAP News приводит данные исследования Стэнфорда по зарплатным ведомостям США: среди 22–25-летних занятость на позициях, наиболее подверженных ИИ, отстала на 19%…",
+    "date": "2026-11-29T15:54:48Z",
+    "date_ru": "29 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/19",
+    "hashtags": [
+      "SAP",
+      "AI",
+      "РынокТруда",
+      "Карьера"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/2026/11/ai-changing-first-job-youth-employment-business-agenda/",
+        "title": "SAP News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-II-menyaet-pervuyu-rabotu--zanyatost-molodyozhi-nado-stavit-v-biznes-povestku-12-01"
+  },
+  {
+    "id": 20,
+    "channel": "sap_ai_news",
+    "title": "SAP: Индия быстрее всех в мире наращивает готовность данных к ИИ",
+    "body_html": "<p>SAP опубликовала обзор своего бизнеса в Индии со ссылкой на исследование Value of AI Report 2026 (вместе с Oxford Economics, 2 600 руководителей в 13 странах, из них 200 из Индии). 63% индийских организаций названы готовыми к ИИ по данным — против 42% годом ранее, это самый высокий рост в мире. ROI от ИИ-инвестиций индийских компаний оценён в $7 млн в этом году с ожидаемым ростом до $16,6 млн через два года; для агентного ИИ — $14,4 млн.</p>\n<p>55% индийских организаций уже назначили отдельных руководителей по ИИ — самая высокая доля в мире. По данным SAP, в стране более 800 клиентов RISE with SAP и 500 клиентов публичного облака, а с SAP-системами связано около 60% ВВП Индии. Рахул Лодхе, глава инженерии Joule и SAP Business AI в Индии, называет следующей задачей переход от пилотов к масштабному управляемому агентному ИИ.</p>\n<p>📅 30 ноября 2026<br>🔗 <a href=\"https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a></p>\n<p>#SAP #BusinessAI #Joule #India</p>",
+    "text": "SAP опубликовала обзор своего бизнеса в Индии со ссылкой на исследование Value of AI Report 2026 (вместе с Oxford Economics, 2 600 руководителей в 13 странах, из них 200 из Индии). 63% индийских организаций названы готовыми к ИИ по данным — против 42% годом ранее, это самый высокий рост в мире. ROI от ИИ-инвестиций индийских компаний оценён в $7 млн в этом году с ожидаемым ростом до $16,6 млн через два года; для агентного ИИ — $14,4 млн.\n\n55% индийских организаций уже назначили отдельных руководителей по ИИ — самая высокая доля в мире. По данным SAP, в стране более 800 клиентов RISE with SAP и 500 клиентов публичного облака, а с SAP-системами связано около 60% ВВП Индии. Рахул Лодхе, глава инженерии Joule и SAP Business AI в Индии, называет следующей задачей переход от пилотов к масштабному управляемому агентному ИИ.\n\n📅 30 ноября 2026\n🔗 SAP News Center\n\n#SAP #BusinessAI #Joule #India",
+    "description": "SAP опубликовала обзор своего бизнеса в Индии со ссылкой на исследование Value of AI Report 2026 (вместе с Oxford Economics, 2 600 руководителей в 13 странах…",
+    "date": "2026-11-30T05:55:23Z",
+    "date_ru": "30 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/20",
+    "hashtags": [
+      "SAP",
+      "BusinessAI",
+      "Joule",
+      "India"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/",
+        "title": "SAP News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-Indiya-bystree-vseh-v-mire-narashchivaet-gotovnost-dannyh-k-II-12-01"
+  },
+  {
+    "id": 21,
+    "channel": "sap_ai_news",
+    "title": "Joyson Electronics переносит ядро на SAP Cloud ERP Private и внедряет SAP Business AI",
+    "body_html": "<p>Китайский автокомпонентный гигант Ningbo Joyson Electronics (20+ стран, 60+ заводов, более 70% выручки за рубежом) переводит ключевые бизнес-системы в SAP Cloud ERP Private и подключает SAP BTP, SAP Business Data Cloud и решения SAP Business AI в единую облачную платформу.</p>\n<p>BDC объединит глобальные данные с сохранением бизнес-контекста и станет основой для ИИ. Первые сценарии Business AI — сверка при закрытии месяца в финансах и выявление рисков в закупочных контрактах; финальное решение остаётся за сотрудниками. Компания расширяется в компоненты для гуманоидных роботов и AI-вычислительные центры.</p>\n<p>📅 23 ноября 2026<br>🔗 <a href=\"https://news.sap.cn/2026/11/joyson-and-sap-join-forces-to-accelerate-the-cloud-migration-of-core-business-systems/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News China</a></p>\n<p>#SAP #BusinessAI #BTP #SAPBDC</p>",
+    "text": "Китайский автокомпонентный гигант Ningbo Joyson Electronics (20+ стран, 60+ заводов, более 70% выручки за рубежом) переводит ключевые бизнес-системы в SAP Cloud ERP Private и подключает SAP BTP, SAP Business Data Cloud и решения SAP Business AI в единую облачную платформу.\n\nBDC объединит глобальные данные с сохранением бизнес-контекста и станет основой для ИИ. Первые сценарии Business AI — сверка при закрытии месяца в финансах и выявление рисков в закупочных контрактах; финальное решение остаётся за сотрудниками. Компания расширяется в компоненты для гуманоидных роботов и AI-вычислительные центры.\n\n📅 23 ноября 2026\n🔗 SAP News China\n\n#SAP #BusinessAI #BTP #SAPBDC",
+    "description": "Китайский автокомпонентный гигант Ningbo Joyson Electronics (20+ стран, 60+ заводов, более 70% выручки за рубежом) переводит ключевые бизнес-системы в SAP Cloud…",
+    "date": "2026-11-30T05:55:27Z",
+    "date_ru": "30 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/21",
+    "hashtags": [
+      "SAP",
+      "BusinessAI",
+      "BTP",
+      "SAPBDC"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.cn/2026/11/joyson-and-sap-join-forces-to-accelerate-the-cloud-migration-of-core-business-systems/",
+        "title": "SAP News China"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Joyson-Electronics-perenosit-yadro-na-SAP-Cloud-ERP-Private-i-vnedryaet-SAP-Business-AI-12-01"
+  },
+  {
+    "id": 22,
+    "channel": "sap_ai_news",
+    "title": "SAP собрала набор инструментов для управления ИИ-агентами: от runtime-шлюза до проверки по EU AI Act",
+    "body_html": "<p>SAP News Center подытожил представленные на TechEd в Берлине решения для AI-governance. Центральное из них — SAP Enterprise AI Gateway на базе SAP Integration Suite: он объединяет аутентификацию, применение политик и маршрутизацию в момент выполнения и контролирует трафик через MCP, API, agent-to-agent-связи и LLM, с мониторингом и учётом использования. Кроме того, клиенты смогут через SAP AI Core напрямую обращаться к выбранным LLM в SAP Sovereign Cloud.</p>\n<p>В SAP LeanIX появились функции, позволяющие enterprise-архитекторам определять, какие архитектурные данные используют Joule Agents; агент извлекает сведения из документов по безопасности и архитектуре, но перед передачей агентам их должен одобрить человек. В SAP AI Agent Hub (реестр агентов, MCP-серверов и LLM) добавлен AI Governance Assistant для оценки рисков по EU AI Act: он помечает неполную документацию, находит высокорисковые системы без классификации и запускает переоценку при существенных изменениях — все результаты остаются черновиками для юридической проверки.</p>\n<p>Отслеживать поведение агентов в контексте бизнес-процессов и их влияние на результаты предлагается с помощью agent mining в SAP Signavio.</p>\n<p>📅 30 ноября 2026<br>🔗 <a href=\"https://news.sap.com/germany/2026/11/sap-sap-vorreiter-ki-governance/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP News Center</a></p>\n<p>#SAP #AIGovernance #Joule #EUAIAct</p>",
+    "text": "SAP News Center подытожил представленные на TechEd в Берлине решения для AI-governance. Центральное из них — SAP Enterprise AI Gateway на базе SAP Integration Suite: он объединяет аутентификацию, применение политик и маршрутизацию в момент выполнения и контролирует трафик через MCP, API, agent-to-agent-связи и LLM, с мониторингом и учётом использования. Кроме того, клиенты смогут через SAP AI Core напрямую обращаться к выбранным LLM в SAP Sovereign Cloud.\n\nВ SAP LeanIX появились функции, позволяющие enterprise-архитекторам определять, какие архитектурные данные используют Joule Agents; агент извлекает сведения из документов по безопасности и архитектуре, но перед передачей агентам их должен одобрить человек. В SAP AI Agent Hub (реестр агентов, MCP-серверов и LLM) добавлен AI Governance Assistant для оценки рисков по EU AI Act: он помечает неполную документацию, находит высокорисковые системы без классификации и запускает переоценку при существенных изменениях — все результаты остаются черновиками для юридической проверки.\n\nОтслеживать поведение агентов в контексте бизнес-процессов и их влияние на результаты предлагается с помощью agent mining в SAP Signavio.\n\n📅 30 ноября 2026\n🔗 SAP News Center\n\n#SAP #AIGovernance #Joule #EUAIAct",
+    "description": "SAP News Center подытожил представленные на TechEd в Берлине решения для AI-governance. Центральное из них — SAP Enterprise AI Gateway на базе SAP Integration…",
+    "date": "2026-11-30T10:50:28Z",
+    "date_ru": "30 ноября 2026",
+    "telegram_url": "https://t.me/sap_ai_news/22",
+    "hashtags": [
+      "SAP",
+      "AIGovernance",
+      "Joule",
+      "EUAIAct"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/germany/2026/11/sap-sap-vorreiter-ki-governance/",
+        "title": "SAP News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-sobrala-nabor-instrumentov-dlya-upravleniya-II-agentami-ot-runtime-shlyuza-do-proverki-po-EU-AI-Act-12-01"
+  },
+  {
+    "id": 23,
+    "channel": "sap_ai_news",
+    "title": "Исследование «SAP S/4HANA 2027»: ИИ стал вторым драйвером перехода, но Joule тормозят лицензии, а governance пока на бумаге",
+    "body_html": "<p>CIO и Computerwoche вместе с All for One и Lufthansa Industry Solutions опросили 306 компаний из DACH (сентябрь 2026). 69% пользователей ERP уже работают на S/4HANA, 73% из них — в облачных вариантах SAP Cloud ERP. Главные драйверы перехода — облачная стратегия (39%) и внедрение ИИ (37%); окончание основной поддержки SAP ERP в 2027 году лишь на четвёртом месте (32%). Концепцию Autonomous Enterprise 58% считают решающей или очень важной, больше всего потенциала для автономных процессов видят в закупках (41%) и финансах (37%).</p>\n<p>SAP Business AI Platform уже используют три из десяти компаний, ещё 41% внедряют. Joule for Consultants или Joule for Developers применяют 63%. Главные барьеры для Joule — неясность с лицензированием, стоимостью и расходом AI Units (45%) и опасения за конфиденциальность проектных данных (42%).</p>\n<p>С управлением ИИ хуже: лишь 26% компаний, использующих или планирующих Joule и агентов SAP, определили и внедрили правила governance, у 37% они внедрены частично. Мешают неясные зоны ответственности (39%) и отсутствие стандартов запуска, эксплуатации и мониторинга ИИ-агентов (38%).</p>\n<p>📅 1 декабря 2026<br>🔗 <a href=\"https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html\" target=\"_blank\" rel=\"noopener noreferrer\">Computerwoche</a></p>\n<p>#SAP #Joule #S4HANA #AIGovernance</p>",
+    "text": "CIO и Computerwoche вместе с All for One и Lufthansa Industry Solutions опросили 306 компаний из DACH (сентябрь 2026). 69% пользователей ERP уже работают на S/4HANA, 73% из них — в облачных вариантах SAP Cloud ERP. Главные драйверы перехода — облачная стратегия (39%) и внедрение ИИ (37%); окончание основной поддержки SAP ERP в 2027 году лишь на четвёртом месте (32%). Концепцию Autonomous Enterprise 58% считают решающей или очень важной, больше всего потенциала для автономных процессов видят в закупках (41%) и финансах (37%).\n\nSAP Business AI Platform уже используют три из десяти компаний, ещё 41% внедряют. Joule for Consultants или Joule for Developers применяют 63%. Главные барьеры для Joule — неясность с лицензированием, стоимостью и расходом AI Units (45%) и опасения за конфиденциальность проектных данных (42%).\n\nС управлением ИИ хуже: лишь 26% компаний, использующих или планирующих Joule и агентов SAP, определили и внедрили правила governance, у 37% они внедрены частично. Мешают неясные зоны ответственности (39%) и отсутствие стандартов запуска, эксплуатации и мониторинга ИИ-агентов (38%).\n\n📅 1 декабря 2026\n🔗 Computerwoche\n\n#SAP #Joule #S4HANA #AIGovernance",
+    "description": "CIO и Computerwoche вместе с All for One и Lufthansa Industry Solutions опросили 306 компаний из DACH (сентябрь 2026). 69% пользователей ERP уже работают на…",
+    "date": "2026-12-01T07:07:00Z",
+    "date_ru": "1 декабря 2026",
+    "telegram_url": "https://t.me/sap_ai_news/23",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "S4HANA",
+      "AIGovernance"
+    ],
+    "sources": [
+      {
+        "url": "https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html",
+        "title": "Computerwoche"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Issledovanie-SAP-S4HANA-2027-II-stal-vtorym-drajverom-perehoda-no-Joule-tormozyat-licenzii-a-governance-poka-na-bumage-12-01"
+  },
+  {
+    "id": 24,
+    "channel": "sap_ai_news",
+    "title": "Safia Cafe & Bakery: машинное обучение на данных SAP прогнозирует спрос — один из немногих публичных кейсов SAP + ИИ в СНГ",
+    "body_html": "<p>Узбекская сеть кафе и пекарен Safia Cafe &amp; Bakery перешла на SAP S/4HANA Cloud Private Edition в рамках RISE with SAP. Интегратор LeverX пишет, что после сбора данных о продажах компания запустила алгоритмы машинного обучения для прогноза спроса на будущие периоды: модели учитывают спонтанные колебания спроса. Joule в публичных материалах Safia не упоминается: речь о ML поверх SAP и о заделе под ИИ-аналитику.</p>\n<p><a href=\"http://Gazeta.uz/\" target=\"_blank\" rel=\"noopener noreferrer\">Gazeta.uz</a> по итогам выступления компании на SAP Business Unleashed Innovation Day (31 июля 2025) сообщает: через год после внедрения точность прогноза продаж выросла, а выручка увеличилась на 15% за счёт лучшего соответствия предложения спросу. По данным издания, у сети более 150 точек и свыше 4500 сотрудников; генеральный директор Сардор Мирзахмедов назвал SAP RISE Private Cloud «основой нашего успеха». Сама компания рассматривает облако как основу для внедрения аналитики на базе ИИ.</p>\n<p>Кейс выносят и на публичные площадки. В мае 2026 Safia рассказывала об опыте цифровой трансформации на SAP Connect Day в Ташкенте. 20 ноября 2026 руководитель отдела аналитики Жахонгир Исаков прочитал в Ташкентском филиале РЭУ им. Г. В. Плеханова лекцию об опыте внедрения SAP и о применении ИИ в управлении предприятием.</p>\n<p>📅 1 декабря 2026<br>🔗 <a href=\"https://leverx.com/ru/case-studies/safia\" target=\"_blank\" rel=\"noopener noreferrer\">LeverX</a> · <a href=\"https://www.gazeta.uz/ru/2025/07/31/sap/\" target=\"_blank\" rel=\"noopener noreferrer\">Gazeta.uz</a> · <a href=\"https://www.spot.uz/ru/2026/05/29/sap/\" target=\"_blank\" rel=\"noopener noreferrer\">Spot</a> · <a href=\"https://reu.uz/ru/universitet-i-biznes-industrialnoe-partnjorstvo-na-praktike/\" target=\"_blank\" rel=\"noopener noreferrer\">РЭУ</a></p>\n<p>#SAP #AI #Safia #S4HANA #MachineLearning</p>",
+    "text": "Узбекская сеть кафе и пекарен Safia Cafe & Bakery перешла на SAP S/4HANA Cloud Private Edition в рамках RISE with SAP. Интегратор LeverX пишет, что после сбора данных о продажах компания запустила алгоритмы машинного обучения для прогноза спроса на будущие периоды: модели учитывают спонтанные колебания спроса. Joule в публичных материалах Safia не упоминается: речь о ML поверх SAP и о заделе под ИИ-аналитику.\n\nGazeta.uz по итогам выступления компании на SAP Business Unleashed Innovation Day (31 июля 2025) сообщает: через год после внедрения точность прогноза продаж выросла, а выручка увеличилась на 15% за счёт лучшего соответствия предложения спросу. По данным издания, у сети более 150 точек и свыше 4500 сотрудников; генеральный директор Сардор Мирзахмедов назвал SAP RISE Private Cloud «основой нашего успеха». Сама компания рассматривает облако как основу для внедрения аналитики на базе ИИ.\n\nКейс выносят и на публичные площадки. В мае 2026 Safia рассказывала об опыте цифровой трансформации на SAP Connect Day в Ташкенте. 20 ноября 2026 руководитель отдела аналитики Жахонгир Исаков прочитал в Ташкентском филиале РЭУ им. Г. В. Плеханова лекцию об опыте внедрения SAP и о применении ИИ в управлении предприятием.\n\n📅 1 декабря 2026\n🔗 LeverX · Gazeta.uz · Spot · РЭУ\n\n#SAP #AI #Safia #S4HANA #MachineLearning",
+    "description": "Узбекская сеть кафе и пекарен Safia Cafe & Bakery перешла на SAP S/4HANA Cloud Private Edition в рамках RISE with SAP. Интегратор LeverX пишет, что после сбора…",
+    "date": "2026-12-01T08:37:31Z",
+    "date_ru": "1 декабря 2026",
+    "telegram_url": "https://t.me/sap_ai_news/24",
+    "hashtags": [
+      "SAP",
+      "AI",
+      "Safia",
+      "S4HANA",
+      "MachineLearning"
+    ],
+    "sources": [
+      {
+        "url": "https://leverx.com/ru/case-studies/safia",
+        "title": "LeverX"
+      },
+      {
+        "url": "https://www.gazeta.uz/ru/2025/07/31/sap/",
+        "title": "Gazeta.uz"
+      },
+      {
+        "url": "https://www.spot.uz/ru/2026/05/29/sap/",
+        "title": "Spot"
+      },
+      {
+        "url": "https://reu.uz/ru/universitet-i-biznes-industrialnoe-partnjorstvo-na-praktike/",
+        "title": "РЭУ"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/Safia-Cafe--Bakery-mashinnoe-obuchenie-na-dannyh-SAP-prognoziruet-spros--odin-iz-nemnogih-publichnyh-kejsov-SAP--II-v-SNG-12-01"
+  },
+  {
+    "id": 25,
+    "channel": "sap_ai_news",
+    "title": "SAP начала поэтапный общий запуск Joule Work, Joule Studio и стандартных AI-агентов",
+    "body_html": "<p>SAP Japan 1 декабря объявила, что SAP начала поэтапно открывать общий доступ (GA) к стандартным AI-агентам для ключевых процессов: финансов, закупок, HR и цепочек поставок. Одновременно поэтапно выходят в GA интерфейс Joule Work и среда разработки Joule Studio. Всего SAP и партнёры представили 40 AI-ассистентов и 300 AI-агентов в рамках SAP Autonomous Suite. Среди примеров — Financial Consolidation Assistant, Sourcing Assistant и Supplier Management Assistant.</p>\n<p>В Joule Studio поэтапно становятся доступны дополнение готовых Joule Agents инструкциями под конкретную компанию и развёртывание собственных агентов в Joule Studio Runtime с запуском из Joule Work. Сторонние агенты смогут вызывать Joule Agents через agent gateway с контролем доступа. Знакомая по TechEd новая табличная модель SAP-RPT-2.0 рассчитана на анализ структурированных данных и поиск аномалий. На I квартал 2027 года SAP Japan называет GA новых функций SAP Knowledge Graph, SAP Enterprise AI Gateway и интеграции с n8n.</p>\n<p>Это контрастирует с недавним материалом manager magazin о сдвиге части AI-продуктов на начало 2027 года: по данным SAP, раскатка уже идёт, хотя часть компонентов действительно запланирована на I квартал.</p>\n<p>📅 1 декабря 2026<br>🔗 <a href=\"https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/\" target=\"_blank\" rel=\"noopener noreferrer\">SAP Japan News Center</a></p>\n<p>#SAP #Joule #JouleStudio #AIагенты</p>",
+    "text": "SAP Japan 1 декабря объявила, что SAP начала поэтапно открывать общий доступ (GA) к стандартным AI-агентам для ключевых процессов: финансов, закупок, HR и цепочек поставок. Одновременно поэтапно выходят в GA интерфейс Joule Work и среда разработки Joule Studio. Всего SAP и партнёры представили 40 AI-ассистентов и 300 AI-агентов в рамках SAP Autonomous Suite. Среди примеров — Financial Consolidation Assistant, Sourcing Assistant и Supplier Management Assistant.\n\nВ Joule Studio поэтапно становятся доступны дополнение готовых Joule Agents инструкциями под конкретную компанию и развёртывание собственных агентов в Joule Studio Runtime с запуском из Joule Work. Сторонние агенты смогут вызывать Joule Agents через agent gateway с контролем доступа. Знакомая по TechEd новая табличная модель SAP-RPT-2.0 рассчитана на анализ структурированных данных и поиск аномалий. На I квартал 2027 года SAP Japan называет GA новых функций SAP Knowledge Graph, SAP Enterprise AI Gateway и интеграции с n8n.\n\nЭто контрастирует с недавним материалом manager magazin о сдвиге части AI-продуктов на начало 2027 года: по данным SAP, раскатка уже идёт, хотя часть компонентов действительно запланирована на I квартал.\n\n📅 1 декабря 2026\n🔗 SAP Japan News Center\n\n#SAP #Joule #JouleStudio #AIагенты",
+    "description": "SAP Japan 1 декабря объявила, что SAP начала поэтапно открывать общий доступ (GA) к стандартным AI-агентам для ключевых процессов: финансов, закупок, HR и…",
+    "date": "2026-12-01T10:52:09Z",
+    "date_ru": "1 декабря 2026",
+    "telegram_url": "https://t.me/sap_ai_news/25",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "JouleStudio",
+      "AIагенты"
+    ],
+    "sources": [
+      {
+        "url": "https://news.sap.com/japan/2026/12/1201_sap-japan-launches-ai-agents-for-core-business-operations/",
+        "title": "SAP Japan News Center"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-nachala-poehtapnyj-obshchij-zapusk-Joule-Work-Joule-Studio-i-standartnyh-AI-agentov-12-01"
+  },
+  {
+    "id": 26,
+    "channel": "sap_ai_news",
+    "title": "SAP и VF Corporation тестируют «AI-магазин» S.Fashion в Валльдорфе",
+    "body_html": "<p>SAP и VF Corporation (The North Face, Timberland, Vans, Eastpak) открыли в штаб-квартире SAP в Валльдорфе пилотный магазин спортивной одежды S.Fashion. В нём проверяют, как AI-агенты, роботы, RFID и SAP Industry AI работают в сквозных розничных процессах: обслуживание покупателей, остатки в реальном времени, ценообразование, заказы и дозаказ товара.</p>\n<p>Покупателям помогает мобильное приложение с Joule, есть голографическая виртуальная примерка, «умное» зеркало в примерочной и станция персонализации, где по эскизу и промпту генерируется рисунок для вышивки. Агенты домена Autonomous Unified Commerce сами классифицируют новые товары, корректируют цены и дозаказывают позиции при низком остатке. Гостей встречает робот Lumi от Lightberry.</p>\n<p>Партнёры также проверяют модели магазина почти без персонала. Кристиан Кляйн говорит, что S.Fashion показывает, как приложения, данные и Industry AI превращают инсайты в действия, «пока сотрудники сохраняют контроль».</p>\n<p>📅 1 декабря 2026<br>🔗 <a href=\"https://www.cio.de/article/4253651/sap-und-sportbekleidungshersteller-vfc-testen-ki-shop.html\" target=\"_blank\" rel=\"noopener noreferrer\">CIO.de</a></p>\n<p>#SAP #Joule #Retail #AI</p>",
+    "text": "SAP и VF Corporation (The North Face, Timberland, Vans, Eastpak) открыли в штаб-квартире SAP в Валльдорфе пилотный магазин спортивной одежды S.Fashion. В нём проверяют, как AI-агенты, роботы, RFID и SAP Industry AI работают в сквозных розничных процессах: обслуживание покупателей, остатки в реальном времени, ценообразование, заказы и дозаказ товара.\n\nПокупателям помогает мобильное приложение с Joule, есть голографическая виртуальная примерка, «умное» зеркало в примерочной и станция персонализации, где по эскизу и промпту генерируется рисунок для вышивки. Агенты домена Autonomous Unified Commerce сами классифицируют новые товары, корректируют цены и дозаказывают позиции при низком остатке. Гостей встречает робот Lumi от Lightberry.\n\nПартнёры также проверяют модели магазина почти без персонала. Кристиан Кляйн говорит, что S.Fashion показывает, как приложения, данные и Industry AI превращают инсайты в действия, «пока сотрудники сохраняют контроль».\n\n📅 1 декабря 2026\n🔗 CIO.de\n\n#SAP #Joule #Retail #AI",
+    "description": "SAP и VF Corporation (The North Face, Timberland, Vans, Eastpak) открыли в штаб-квартире SAP в Валльдорфе пилотный магазин спортивной одежды S.Fashion. В нём…",
+    "date": "2026-12-01T10:52:16Z",
+    "date_ru": "1 декабря 2026",
+    "telegram_url": "https://t.me/sap_ai_news/26",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "Retail",
+      "AI"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cio.de/article/4253651/sap-und-sportbekleidungshersteller-vfc-testen-ki-shop.html",
+        "title": "CIO.de"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-i-VF-Corporation-testiruyut-AI-magazin-SFashion-v-Valldorfe-12-01"
+  },
+  {
+    "id": 27,
+    "channel": "sap_ai_news",
+    "title": "SAP вводит сертификацию партнёрских Joule-агентов и MCP-интеграций",
+    "body_html": "<p>SAP Integration and Certification Center объявил три новые сертификации в портфеле SAP Business AI Platform, которые стартуют в декабре 2026 года. Joule-AGNT предназначена для партнёрских агентов, созданных в Joule Studio, включая intent-based и pro-code агентов. IS-CORE охватывает классические интеграции на SAP Integration Suite: A2A, Event Mesh, OData/REST, Cloud Connector.</p>\n<p>Самая новая — IS-AGENTIC. Она проверяет партнёрские пакеты, которые открывают AI-агентам доступ к данным и процессам SAP через Model Context Protocol на Integration Suite: MCP Gateway, API как MCP-инструменты, iFlow с MCP-сервером. Решения проверяют на соответствие техническим требованиям, требованиям безопасности и принципам clean core.</p>\n<p>📅 30 ноября 2026<br>🔗 <a href=\"https://community.sap.com/t5/technology-blog-posts-by-sap/three-new-sap-integration-certifications-go-live-joule-agnt-is-core-and-is/ba-p/14532284\" target=\"_blank\" rel=\"noopener noreferrer\">SAP Community</a></p>\n<p>#SAP #Joule #MCP #BTP</p>",
+    "text": "SAP Integration and Certification Center объявил три новые сертификации в портфеле SAP Business AI Platform, которые стартуют в декабре 2026 года. Joule-AGNT предназначена для партнёрских агентов, созданных в Joule Studio, включая intent-based и pro-code агентов. IS-CORE охватывает классические интеграции на SAP Integration Suite: A2A, Event Mesh, OData/REST, Cloud Connector.\n\nСамая новая — IS-AGENTIC. Она проверяет партнёрские пакеты, которые открывают AI-агентам доступ к данным и процессам SAP через Model Context Protocol на Integration Suite: MCP Gateway, API как MCP-инструменты, iFlow с MCP-сервером. Решения проверяют на соответствие техническим требованиям, требованиям безопасности и принципам clean core.\n\n📅 30 ноября 2026\n🔗 SAP Community\n\n#SAP #Joule #MCP #BTP",
+    "description": "SAP Integration and Certification Center объявил три новые сертификации в портфеле SAP Business AI Platform, которые стартуют в декабре 2026 года. Joule-AGNT…",
+    "date": "2026-12-01T10:52:22Z",
+    "date_ru": "1 декабря 2026",
+    "telegram_url": "https://t.me/sap_ai_news/27",
+    "hashtags": [
+      "SAP",
+      "Joule",
+      "MCP",
+      "BTP"
+    ],
+    "sources": [
+      {
+        "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/three-new-sap-integration-certifications-go-live-joule-agnt-is-core-and-is/ba-p/14532284",
+        "title": "SAP Community"
+      }
+    ],
+    "telegraph_url": "https://telegra.ph/SAP-vvodit-sertifikaciyu-partnyorskih-Joule-agentov-i-MCP-integracij-12-01"
+  }
+]

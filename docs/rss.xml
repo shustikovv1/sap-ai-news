@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SAP AI — новости SAP и искусственного интеллекта</title>
+    <link>https://shustikovv1.github.io/sap-ai-news/</link>
+    <description>Главные новости SAP и искусственного интеллекта со всего мира на русском: Joule, SAP Business AI, BTP, кейсы и аналитика. Со ссылками на первоисточники.</description>
+    <language>ru</language>
+    <lastBuildDate>Tue, 01 Dec 2026 13:55:29 +0000</lastBuildDate>
+    <item>
+      <title>SAP вводит сертификацию партнёрских Joule-агентов и MCP-интеграций</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/27.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/27.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:52:22 +0000</pubDate>
+      <description>SAP Integration and Certification Center объявил три новые сертификации в портфеле SAP Business AI Platform, которые стартуют в декабре 2026 года. Joule-AGNT…</description>
+      <source url="https://t.me/sap_ai_news/27">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP и VF Corporation тестируют «AI-магазин» S.Fashion в Валльдорфе</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/26.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/26.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:52:16 +0000</pubDate>
+      <description>SAP и VF Corporation (The North Face, Timberland, Vans, Eastpak) открыли в штаб-квартире SAP в Валльдорфе пилотный магазин спортивной одежды S.Fashion. В нём…</description>
+      <source url="https://t.me/sap_ai_news/26">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP начала поэтапный общий запуск Joule Work, Joule Studio и стандартных AI-агентов</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/25.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/25.html</guid>
+      <pubDate>Tue, 01 Dec 2026 10:52:09 +0000</pubDate>
+      <description>SAP Japan 1 декабря объявила, что SAP начала поэтапно открывать общий доступ (GA) к стандартным AI-агентам для ключевых процессов: финансов, закупок, HR и…</description>
+      <source url="https://t.me/sap_ai_news/25">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Safia Cafe &amp; Bakery: машинное обучение на данных SAP прогнозирует спрос — один из немногих публичных кейсов SAP + ИИ в СНГ</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/24.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/24.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:37:31 +0000</pubDate>
+      <description>Узбекская сеть кафе и пекарен Safia Cafe &amp; Bakery перешла на SAP S/4HANA Cloud Private Edition в рамках RISE with SAP. Интегратор LeverX пишет, что после сбора…</description>
+      <source url="https://t.me/sap_ai_news/24">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Исследование «SAP S/4HANA 2027»: ИИ стал вторым драйвером перехода, но Joule тормозят лицензии, а governance пока на бумаге</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/23.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/23.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:07:00 +0000</pubDate>
+      <description>CIO и Computerwoche вместе с All for One и Lufthansa Industry Solutions опросили 306 компаний из DACH (сентябрь 2026). 69% пользователей ERP уже работают на…</description>
+      <source url="https://t.me/sap_ai_news/23">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP собрала набор инструментов для управления ИИ-агентами: от runtime-шлюза до проверки по EU AI Act</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/22.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/22.html</guid>
+      <pubDate>Mon, 30 Nov 2026 10:50:28 +0000</pubDate>
+      <description>SAP News Center подытожил представленные на TechEd в Берлине решения для AI-governance. Центральное из них — SAP Enterprise AI Gateway на базе SAP Integration…</description>
+      <source url="https://t.me/sap_ai_news/22">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Joyson Electronics переносит ядро на SAP Cloud ERP Private и внедряет SAP Business AI</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/21.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/21.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:55:27 +0000</pubDate>
+      <description>Китайский автокомпонентный гигант Ningbo Joyson Electronics (20+ стран, 60+ заводов, более 70% выручки за рубежом) переводит ключевые бизнес-системы в SAP Cloud…</description>
+      <source url="https://t.me/sap_ai_news/21">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP: Индия быстрее всех в мире наращивает готовность данных к ИИ</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/20.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/20.html</guid>
+      <pubDate>Mon, 30 Nov 2026 05:55:23 +0000</pubDate>
+      <description>SAP опубликовала обзор своего бизнеса в Индии со ссылкой на исследование Value of AI Report 2026 (вместе с Oxford Economics, 2 600 руководителей в 13 странах…</description>
+      <source url="https://t.me/sap_ai_news/20">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP: ИИ меняет первую работу — занятость молодёжи надо ставить в бизнес-повестку</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/19.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/19.html</guid>
+      <pubDate>Sun, 29 Nov 2026 15:54:48 +0000</pubDate>
+      <description>SAP News приводит данные исследования Стэнфорда по зарплатным ведомостям США: среди 22–25-летних занятость на позициях, наиболее подверженных ИИ, отстала на 19%…</description>
+      <source url="https://t.me/sap_ai_news/19">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Сокращения в SAP из-за ИИ: в отдельных отделах — до 20%</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/18.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/18.html</guid>
+      <pubDate>Sun, 29 Nov 2026 15:54:43 +0000</pubDate>
+      <description>Новые подробности о возможной реструктуре SAP под ИИ. Источник WirtschaftsWoche утверждает, что планы уже проработаны: «списки уже ходят», а квоты различаются…</description>
+      <source url="https://t.me/sap_ai_news/18">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP Databricks получит полный набор функций Databricks, Genie свяжут с Joule</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/17.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/17.html</guid>
+      <pubDate>Sun, 29 Nov 2026 10:53:12 +0000</pubDate>
+      <description>На Data + AI World Tour в Мюнхене Databricks рассказала подробности расширения, анонсированного на SAP TechEd: версия Databricks внутри SAP Business Data Cloud…</description>
+      <source url="https://t.me/sap_ai_news/17">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP подтвердила киберинцидент в своей среде разработки на GitHub</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/13.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/13.html</guid>
+      <pubDate>Sat, 28 Nov 2026 10:53:34 +0000</pubDate>
+      <description>SAP подтвердила инцидент безопасности после публикации Der Spiegel: по данным журнала, атакующие проникли в среду разработки компании на GitHub, получили токены…</description>
+      <source url="https://t.me/sap_ai_news/13">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>CTO SAP в Bloomberg: ИИ не убивает корпоративный софт, а делает его ценнее</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/12.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/12.html</guid>
+      <pubDate>Sat, 28 Nov 2026 05:51:37 +0000</pubDate>
+      <description>Технический директор SAP Филипп Херциг в подкасте Bloomberg Intelligence «Tech Disruptors» обсудил с аналитиком Анурагом Раной, разрушает ли ИИ рынок…</description>
+      <source url="https://t.me/sap_ai_news/12">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP AI Core запущен в Китае, первый партнёр по LLM — Qwen от Alibaba</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/11.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/11.html</guid>
+      <pubDate>Fri, 27 Nov 2026 15:48:49 +0000</pubDate>
+      <description>SAP China и Alibaba Group объявили о новом этапе стратегического сотрудничества: SAP AI Core официально запущен в Китае, а большая языковая модель Qwen (千问)…</description>
+      <source url="https://t.me/sap_ai_news/11">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Bloomberg: SAP рассматривает сокращение не менее 10 000 сотрудников в рамках ИИ-реструктуризации</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/10.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/10.html</guid>
+      <pubDate>Fri, 27 Nov 2026 15:48:43 +0000</pubDate>
+      <description>По данным Bloomberg со ссылкой на осведомлённые источники, SAP готовит реструктуризацию, связанную с ИИ, которая может затронуть минимум 10 000 рабочих мест…</description>
+      <source url="https://t.me/sap_ai_news/10">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP и planqc показали квантовый компьютер в ландшафте SAP</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/9.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/9.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:49 +0000</pubDate>
+      <description>На Quantum Day Munich SAP и мюнхенский производитель квантовых компьютеров planqc впервые показали, как нейтрально-атомный квантовый компьютер встраивается в…</description>
+      <source url="https://t.me/sap_ai_news/9">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Whitepaper SAP: без бизнес-контекста агентам нельзя доверять автономию</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/8.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/8.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:46 +0000</pubDate>
+      <description>SAP News разобрал whitepaper «Trusted Before Autonomous» от Reltio (компания SAP), основанный на программе для 22 топ-менеджеров. В демонстрации агент с…</description>
+      <source url="https://t.me/sap_ai_news/8">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>PwC: ИИ помогает обосновать апгрейд ERP, но это не единственный путь</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/7.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/7.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:42 +0000</pubDate>
+      <description>PwC советует включать эффект от ИИ в бизнес-кейс миграции: «чистый» digital core упрощает внедрение агентов и ускоряет отдачу. Бюджеты на ERP и на ИИ теперь…</description>
+      <source url="https://t.me/sap_ai_news/7">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>CAIO SAP: в Joule Work можно ограничить дневной расход ИИ</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/6.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/6.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:39 +0000</pubDate>
+      <description>Главный ИИ-директор SAP Джонатан фон Рюден рассказал, как сдерживать стоимость агентов. В Joule Work можно задать дневной лимит на сотрудника и разные бюджеты…</description>
+      <source url="https://t.me/sap_ai_news/6">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>DSAG: доступ к SAP AI для on-prem может обойти средний бизнес</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/5.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/5.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:35 +0000</pubDate>
+      <description>Новый председатель немецкоязычной группы пользователей DSAG Томас Хенцлер назвал Joule Studio 2.0 «скачком вперёд», но коммерческие условия доступа остаются…</description>
+      <source url="https://t.me/sap_ai_news/5">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>AWS и SAP запустили agent-to-agent совместимость</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/4.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/4.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:32 +0000</pubDate>
+      <description>Агент на Amazon Bedrock AgentCore теперь может обнаружить Joule-агента, отправить ему задачу через SAP agent gateway по открытому протоколу A2A (под эгидой…</description>
+      <source url="https://t.me/sap_ai_news/4">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>SAP усиливает связку Joule Work с Microsoft Work IQ и Copilot Studio</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/3.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/3.html</guid>
+      <pubDate>Fri, 27 Nov 2026 14:24:28 +0000</pubDate>
+      <description>SAP объявила, что Joule Work становится совместимым с Microsoft Work IQ, представленным на Ignite: к операционным данным и процессам SAP добавляется рабочий…</description>
+      <source url="https://t.me/sap_ai_news/3">@sap_ai_news</source>
+    </item>
+    <item>
+      <title>Manager Magazin: ключевые ИИ-продукты SAP снова сдвигаются</title>
+      <link>https://shustikovv1.github.io/sap-ai-news/posts/2.html</link>
+      <guid isPermaLink="true">https://shustikovv1.github.io/sap-ai-news/posts/2.html</guid>
+      <pubDate>Fri, 27 Nov 2026 13:55:25 +0000</pubDate>
+      <description>По данным издания, запуск Joule Work, Joule Studio и продуктов партнёрства с n8n переносится на I квартал 2027 года, приоритетом названы стабильность и…</description>
+      <source url="https://t.me/sap_ai_news/2">@sap_ai_news</source>
+    </item>
+  </channel>
+</rss>

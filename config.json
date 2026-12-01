@@ -1,0 +1,15 @@
+{
+  "base_url": "https://shustikovv1.github.io/sap-ai-news",
+  "github_repo": "shustikovv1/sap-ai-news",
+  "channel": "sap_ai_news",
+  "site_name": "SAP AI — новости SAP и искусственного интеллекта",
+  "short_name": "SAP AI",
+  "description": "Главные новости SAP и искусственного интеллекта со всего мира на русском: Joule, SAP Business AI, BTP, кейсы и аналитика. Со ссылками на первоисточники.",
+  "language": "ru",
+  "locale": "ru_RU",
+  "author": "SAP AI",
+  "telegram_url": "https://t.me/sap_ai_news",
+  "telegram_preview": "https://t.me/s/sap_ai_news",
+  "google_site_verification": "",
+  "yandex_verification": ""
+}
